@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: "Noto Serif Bengali", serif;
+  line-height: 1.8;
+}
+h1, h2, h3, h4 {
+  font-weight: 600;
+  line-height: 1.45;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  vertical-align: top;
+  padding: .5rem .65rem;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
